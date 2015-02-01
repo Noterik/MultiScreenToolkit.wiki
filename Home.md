@@ -1,0 +1,3 @@
+Welcome to the MultiScreenToolkit wiki!
+
+So you made it to the second step, you found the wiki. If you are looking for a simple javascript or lib that will you can include in your own code this is not it sorry. What you have found is a extension to our bigger developers platform called springfield. We hope you will take the time to read some more about what it is and why we need such a big system to make multiscreen applications simple. 
