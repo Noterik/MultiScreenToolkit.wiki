@@ -43,6 +43,7 @@ You can make screen variable persistent by adding them to the screen variables r
 ### Example: Making a query persistent**
 
 **ExampleApplication.java**
+
     public class MyeuscreenApplication extends Html5Application {
 
         public MyeuscreenApplication(String id){
