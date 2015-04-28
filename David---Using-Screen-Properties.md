@@ -14,13 +14,13 @@ Data stored with s.setProperty(String key, Object value) will be saved in the cu
 
 ## Retrieving data
 
-**Example: Retrieving searchword**
+### Example: Retrieving searchword**
 
 `String s = (String) s.getProperty("searchword");`
 
 You will have to remember yourself what type of data your variable was, and cast the value into the correct data type (in this case String). 
 
-**Example: Storing and retrieving a more complex datastructure**
+### Example: Storing and retrieving a more complex datastructure
 
     //Create new HashMap that contains usercolors
     Map<String, String> userColors = new HashMap<String, String>();
@@ -34,9 +34,24 @@ You will have to remember yourself what type of data your variable was, and cast
     //Lets retrieve the userColors
     userColors = (HashMap<String, String>) s.getProperty("userColors");
 
-### Storing user credentials
+## Making Screen properties persistent
 
-UserStorageApplication.java <extends HTML5Application>
+There are times when you want to make a certain variable persistent, so that you can use it after the restoration of a Screen. An example of this might be storing user credentials, so that a user doesn't have to log in every time they open a screen. 
+
+You can make screen variable persistent by adding them to the screen variables recovery list of the application. This recovery list is reachable from the application. The following example shows how to make a variable persistent.
+
+### Example: Making a username persistent**
+
+**ExampleApplication.java <extends HTML5Application>**
+    
+    public class MyeuscreenApplication extends Html5Application{
+        super(id);
+        this.setSessionRecovery(true);
+        this.addToRecoveryList("username");
+    }
+
+
+
 
 
 
