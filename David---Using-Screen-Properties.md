@@ -48,15 +48,21 @@ You can make screen variable persistent by adding them to the screen variables r
 
         public MyeuscreenApplication(String id){
             super(id);
+            
+            //This indicates that want to activate session recovery functionality for this application.
             this.setSessionRecovery(true);
+
+            //This indicates that we want to make the screen property "query" persistent. 
             this.addToRecoveryList("query");
         }
 
+        //This function is called when a new screen is created, if a screen has already been opened on the current device, it will restore the persistent properties of the previous time the screen was opened.
         public void onNewScreen(Screen s) {
             String query = (String) s.getProperty("query");
             System.out.println("THE QUERY = " + query);
         }
-
+        
+        //This is a function that is called from the client. Saves the current query to the screen object.
         public void setQueryForScreen(Screen s, String query){
             s.setProperty("query", query);
         }
