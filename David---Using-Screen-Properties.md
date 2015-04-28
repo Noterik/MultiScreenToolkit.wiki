@@ -32,8 +32,7 @@ userColors.put("anne", "#62FFI1");
 s.setProperty("userColors", userColors);
 
 //Lets retrieve the userColors
-userColors = (HashMap<String, String>) s.getProperty("userColors");
-`
+userColors = (HashMap<String, String>) s.getProperty("userColors");`
 
 ### Storing user credentials
 
