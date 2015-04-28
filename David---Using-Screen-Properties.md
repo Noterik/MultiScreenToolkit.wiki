@@ -14,7 +14,7 @@ Data stored with s.setProperty(String key, Object value) will be saved in the cu
 
 ## Retrieving data
 
-### Example: Retrieving searchword**
+### Example: Retrieving searchword
 
 `String s = (String) s.getProperty("searchword");`
 
@@ -40,7 +40,7 @@ There are times when you want to make a certain variable persistent, so that you
 
 You can make screen variable persistent by adding them to the screen variables recovery list of the application. This recovery list is reachable from the application. The following example shows how to make a variable persistent.
 
-### Example: Making a query persistent**
+### Example: Making a query persistent
 
 **ExampleApplication.java**
 
