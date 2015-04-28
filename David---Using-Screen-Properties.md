@@ -22,17 +22,17 @@ You will have to remember yourself what type of data your variable was, and cast
 
 **Example: Storing and retrieving a more complex datastructure**
 
-`//Create new HashMap that contains usercolors`
-Map<String, String> userColors = new HashMap<String, String>();
-//Lets add some data
-userColors.put("pete", "#54IKF4");
-userColors.put("anne", "#62FFI1");
+`//Create new HashMap that contains usercolors``
+`Map<String, String> userColors = new HashMap<String, String>();`
+`//Lets add some data`
+`userColors.put("pete", "#54IKF4");`
+`userColors.put("anne", "#62FFI1");`
 
-//Save the HashMap to the screen
-s.setProperty("userColors", userColors);
+`//Save the HashMap to the screen`
+`s.setProperty("userColors", userColors);`
 
-//Lets retrieve the userColors
-userColors = (HashMap<String, String>) s.getProperty("userColors");`
+`//Lets retrieve the userColors`
+`userColors = (HashMap<String, String>) s.getProperty("userColors");`
 
 ### Storing user credentials
 
