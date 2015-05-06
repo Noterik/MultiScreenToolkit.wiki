@@ -70,7 +70,11 @@ Currently you can only make a String persistent.
         }
     }
 
+### More complete example
 
+A working example app that uses session properties can be found here:
+
+https://github.com/Noterik/smt_sessionexampleapp
 
 
 
